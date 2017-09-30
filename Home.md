@@ -5,3 +5,7 @@
 * Consulted with Course Instructor to get started with GitHub i.e. how to clone, push, status, commit etc.
 * Uploaded Linux kernel source code to the GitHub Repository.
 * Added the Course Instructor as a collaborator in GitHub.
+
+### Week 2 (September 24 - 30, 2017)
+* Read the Self-Configuring RED Gateway research paper.
+* learned some basics on GitHub and Git.
