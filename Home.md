@@ -2,10 +2,11 @@
 ## Weekly Progress
 ### Week 1 (September 10 - 16, 2017)
 * Completed the setting up of Github repository for this project.
-* Consulted with Course Instructor to get started with GitHub i.e. how to clone, push, status, commit etc.
+* Consulted with Course Instructor to get started with GitHub.  
+* Learned some basics of GitHub and Git i.e. how to clone, push, commit etc.
 * Uploaded Linux kernel source code to the GitHub Repository.
 * Added the Course Instructor as a collaborator in GitHub.
 
 ### Week 2 (September 24 - 30, 2017)
 * Read the Self-Configuring RED Gateway research paper.
-* learned how to compile and configure the Linux kernel.
+* Learned how to compile and configure the Linux kernel.
