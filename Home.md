@@ -8,4 +8,4 @@
 
 ### Week 2 (September 24 - 30, 2017)
 * Read the Self-Configuring RED Gateway research paper.
-* learned some basics on GitHub and Git.
+* learned how to compile and configure the Linux kernel.
