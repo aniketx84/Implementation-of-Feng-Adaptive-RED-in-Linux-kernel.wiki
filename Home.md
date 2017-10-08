@@ -10,3 +10,7 @@
 ### Week 2 (September 24 - 30, 2017)
 * Read the Self-Configuring RED Gateway research paper.
 * Learned how to compile and configure the Linux kernel.
+
+### Week 3(October 1 -7, 2017)
+* Read RED implementation in Linux kernel.
+* Started reading Linux Kernel Module Programming Guide.
