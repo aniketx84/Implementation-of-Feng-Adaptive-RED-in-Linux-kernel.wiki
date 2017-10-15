@@ -14,3 +14,7 @@
 ### Week 3 (October 1 -7, 2017)
 * Read the RED implementation in Linux kernel.
 * Started reading Linux Kernel Module Programming Guide.
+
+### Week 4 (October 8-14, 2017)
+* Implemented SCRED logic code in Linux Kernel.
+* Sent the code for review.
