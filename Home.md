@@ -18,4 +18,4 @@
 ### Week 4 (October 8-14, 2017)
 * Implemented SCRED logic code in Linux Kernel.
 * Sent the code for review to Instructor.
-* Started Discussion about changes we can do to make the code more accurate.
+* Started discussion about changes we can do to make the code more accurate.
