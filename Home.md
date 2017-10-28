@@ -1,42 +1,29 @@
 # This is a Wiki for Assignment #FP6 in CS822
 ## Weekly Progress
-### Week 1 (August 10 - 17, 2017)
-* Read many Journal paper and Conference Paper.
-* Submitted abstract paper on selected paper. 
+### Week 1 (September 10 - 16, 2017)
+* Completed the setting up of Github repository for this project.
+* Consulted with Course Instructor to get started with GitHub.  
+* Learned some basics of GitHub and Git i.e. how to clone, push, commit etc.
+* Uploaded Linux kernel source code to the GitHub Repository.
+* Added the Course Instructor as a collaborator in GitHub.
 
-### Week 2 (August 18 - 25, 2017)
-* Read and Collect data about DNA cryptography.
+### Week 2 (September 24 - 30, 2017)
+* Read the Self-Configuring RED Gateway research paper.
+* Learned how to compile and configure the Linux kernel.
 
-### Week 3 (August 26 - September 1, 2017)
-* Read the submitted Conference paper deeply.
+### Week 3 (October 1 -7, 2017)
+* Read the RED implementation in Linux kernel.
+* Started reading Linux Kernel Module Programming Guide.
 
-### Week 4 (September 2 - 8, 2017)
-* Prepared a roughly plan for mini project modules.
+### Week 4 (October 8-14, 2017)
+* Implemented SCRED logic code in Linux Kernel.
+* Sent the code for review to Instructor.
+* Started a discussion about changes we can do to make the code more accurate.
 
-### Week 5 (September 9 - 15, 2017)
-* Started Coding for first module
+### Week 4 (October 15-21, 2017)
+* Updated the code as suggested by the instructor.
+* Compiled the Linux Kernel after the changes successfully.
 
-### Week 6 (September 16 - 22, 2017)
-* Completed coding for encryption module.
-* Started Coding for Decryption module.
-
-### Week 7 (September 23 - 29, 2017)
-* Completed coding for decryption module.
-* Started reading for socket programming.
-
-### Week 8 (October 30 - 6, 2017)
-* Successfully implemented client-server module.
-
-### Week 9 (October 7 - 13, 2017)
-* Successfully implemented client-server module.
-
-### Week 10 (October 14 - 20, 2017)
-* Linked all the modules.
-
-### Week 11 (October 21- 27, 2017)
-* Started Reading about some other cryptography implementation for comparasion.
-
-
-
-
-
+### Week 5 (October 22-28, 2017)
+* Started studying about flent for testing implementation.
+* Started setting up the topology for testing.
