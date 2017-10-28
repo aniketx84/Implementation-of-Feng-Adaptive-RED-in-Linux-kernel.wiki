@@ -18,8 +18,12 @@
 ### Week 4 (October 8-14, 2017)
 * Implemented SCRED logic code in Linux Kernel.
 * Sent the code for review to Instructor.
-* Started discussion about changes we can do to make the code more accurate.
+* Started a discussion about changes we can do to make the code more accurate.
 
-### Week 4 (October 14-21, 2017)
+### Week 4 (October 15-21, 2017)
+* Updated the code as suggested by the instructor.
+* Compiled the Linux Kernel after the changes successfully.
+
+### Week 5 (October 22-28, 2017)
 * Started studying about flent for testing implementation.
-* Started setting up the topology and flent.
+* Started setting up the topology for testing.
