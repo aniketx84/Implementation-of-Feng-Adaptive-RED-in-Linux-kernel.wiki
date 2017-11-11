@@ -27,3 +27,7 @@
 ### Week 6 (October 22-28, 2017)
 * Started studying about flent for testing implementation.
 * Started setting up the topology for testing.
+
+### Week 7 (October 29- November 4, 2017)
+* Update code as suggested by the instructor.
+
