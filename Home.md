@@ -16,7 +16,7 @@
 * Started reading Linux Kernel Module Programming Guide.
 
 ### Week 4 (October 8-14, 2017)
-* Implemented SCRED logic code in Linux Kernel.
+* Implemented Feng Adaptive logic code in Linux Kernel.
 * Sent the code for review to Instructor.
 * Started a discussion about changes we can do to make the code more accurate.
 
@@ -30,4 +30,15 @@
 
 ### Week 7 (October 29- November 4, 2017)
 * Update code as suggested by the instructor.
+
+### Week 8 (November 5- November 11, 2017)
+* Successfully completed testing of Feng Adaptive Red AQM using Flent.
+* Generated the patch for Feng Adaptive Red AQM in Linux kernel
+* Sent the generated Feng Adaptive Red Test results and Feng Adaptive Red Patch to the instructor for review.
+### Summary
+* Successfully completed the implementation of Feng Adaptive Red in Linux kernel
+
+### List of files modified:
+* net/sched/sch_red.c
+* include/net/red.h
 
